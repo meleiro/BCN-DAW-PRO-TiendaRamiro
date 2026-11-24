@@ -16,6 +16,8 @@ public class ClienteDAOOrm {
             return em.createQuery("SELECT e FROM ClienteEntidad e ORDER BY e.id",
                     ClienteEntidad.class).getResultList();
         }
+
+
     }
 
     public ClienteEntidad buscar(int id){

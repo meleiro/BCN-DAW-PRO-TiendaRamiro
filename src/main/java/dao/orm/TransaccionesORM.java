@@ -11,7 +11,7 @@ public class TransaccionesORM {
 
     }
 
-    static <T> T ejecutar(Function<EntityManager, T> accion) {
+    public static <T> T ejecutar(Function<EntityManager, T> accion) {
         try(EntityManager em = JpaUtil.abrir()) {
             EntityTransaction tx = em.getTransaction();
 
